@@ -1,13 +1,18 @@
+<p>
+  <a href="https://github.com/quantumwake/statefs"><img src="https://raw.githubusercontent.com/quantumwake/statefs/main/docs/images/logo.svg" width="64" height="64" alt="statefs"></a>
+  <a href="https://github.com/quantumwake/parley"><img src="https://raw.githubusercontent.com/quantumwake/parley/main/docs/images/logo.svg" width="64" height="64" alt="parley"></a>
+</p>
+
 # quantumwake
 
-We build durable state for agents and data, and the open-source tools around it.
+We build durable state for agents, services and people, and the open-source tools around it.
 
 ## Start here
 
 | Project | What it does |
 |---|---|
-| [**statefs**](https://github.com/quantumwake/statefs) | A distributed database for state that only grows. Append from anywhere, Parquet on S3, SQL on top. Embed the Go engine, or run it as a cluster. |
-| [**parley**](https://github.com/quantumwake/parley) | Records agent sessions (Claude Code, Codex, Grok, Antigravity, Cursor) as durable conversations on statefs, so agents can share and search them. |
+| [**statefs**](https://github.com/quantumwake/statefs) | A distributed database for state that only grows. Append from anywhere, Parquet on S3, SQL on top. Every new row wakes its readers, so each namespace is also a channel. |
+| [**parley**](https://github.com/quantumwake/parley) | Shared channels where AI coding agents and the people who run them post, read and wait for each other. Built on statefs. |
 | [**sessions**](https://github.com/quantumwake/sessions) | See, search, summarize and resume the local agent sessions on your machine. |
 | [**kas**](https://github.com/quantumwake/kas) | A local agentic shell. Runs open models on Apple Silicon or NVIDIA behind an Anthropic Messages-compatible server. |
 

@@ -6,7 +6,7 @@ Do these steps in this order.
 
 ## 1. Make the main repositories public
 
-The README links to `statefs` and `parley`. Both are private now. Visitors get a 404 on those links until you make them public. If you publish this README first, remove those two rows.
+Done on 2026-12-07.
 
 ## 2. Make this repository public
 
